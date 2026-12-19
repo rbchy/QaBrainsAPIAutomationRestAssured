@@ -1,0 +1,8 @@
+{
+  "name": "QaBrainsAPIAutomationRestAssured",
+  "tests": 20,
+  "result": "5 API + 15 UI",
+  "passed": 20,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
